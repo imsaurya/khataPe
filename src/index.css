@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Devanagari", "Noto Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #1A1A1A;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+}
+
+/* Fix for mobile height issues and centering for desktop */
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #F8F9FA;
+}
+
+#root > div {
+  width: 100%;
+  max-width: 480px; /* Max mobile width */
+  margin: 0 auto;
+  position: relative;
+  background-color: #FFFFFF;
+  box-shadow: 0 0 100px rgba(0,0,0,0.05);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 480px) {
+  #root > div {
+    min-height: 850px;
+    height: 90vh;
+    border-radius: 40px;
+    margin: 40px auto;
+    overflow: hidden;
+    border: 12px solid #1A1A1A;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+  }
+}
+
+button {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hide scrollbars */
+::-webkit-scrollbar {
+  display: none;
+}
